@@ -16,4 +16,4 @@ jobs:
       - run: gh issue close $ISSUE --comment "We are pausing the creation of new issues at this time to focus on existing issues. Thank you for understanding."
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          ISSUE: ${{ github.event.issue.number }}
+          ISSUE: ${{ github.event.issue.html_url }}
