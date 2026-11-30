@@ -1,0 +1,18 @@
+name: New translation
+description: Let us know of a new language translation you're working on
+labels: ["documentation"]
+body:
+  - type: input
+    id: which
+    attributes:
+      label: Docs this is for
+      placeholder: ex. new user
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL to the repo where you're working
+      placeholder: ex. http://github.com/your-username/your-repo
+    validations:
+      required: true
