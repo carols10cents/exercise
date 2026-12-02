@@ -1,6 +1,6 @@
 name: Pull request management
 on:
-  pull_request:
+  pull_request_target: # This is safe because the action never checks out the pull request code.
     types: [opened]
 
 permissions:
